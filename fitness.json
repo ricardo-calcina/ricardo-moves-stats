@@ -1,0 +1,142 @@
+{
+  "source": "garmin",
+  "updated": "2026-12-12T20:20:27+00:00",
+  "credit": "Garmin Forerunner 570",
+  "totals": {
+    "year": 2026,
+    "runKm": 401,
+    "runs": 37,
+    "sessions": 67,
+    "hours": 88,
+    "streakWeeks": 1,
+    "liftedKg": 32402,
+    "strengthSessions": 7
+  },
+  "monthly": [
+    {
+      "month": "2026-01",
+      "runKm": 0.0,
+      "runs": 0,
+      "sessions": 0,
+      "liftedKg": 0
+    },
+    {
+      "month": "2026-02",
+      "runKm": 0.0,
+      "runs": 0,
+      "sessions": 0,
+      "liftedKg": 0
+    },
+    {
+      "month": "2026-03",
+      "runKm": 0.0,
+      "runs": 0,
+      "sessions": 0,
+      "liftedKg": 0
+    },
+    {
+      "month": "2026-04",
+      "runKm": 31.3,
+      "runs": 4,
+      "sessions": 8,
+      "liftedKg": 600
+    },
+    {
+      "month": "2026-05",
+      "runKm": 5.0,
+      "runs": 1,
+      "sessions": 5,
+      "liftedKg": 11845
+    },
+    {
+      "month": "2026-06",
+      "runKm": 96.7,
+      "runs": 9,
+      "sessions": 16,
+      "liftedKg": 0
+    },
+    {
+      "month": "2026-07",
+      "runKm": 218.3,
+      "runs": 15,
+      "sessions": 15,
+      "liftedKg": 0
+    },
+    {
+      "month": "2026-08",
+      "runKm": 4.3,
+      "runs": 1,
+      "sessions": 9,
+      "liftedKg": 13555
+    },
+    {
+      "month": "2026-09",
+      "runKm": 17.4,
+      "runs": 3,
+      "sessions": 5,
+      "liftedKg": 0
+    },
+    {
+      "month": "2026-10",
+      "runKm": 24.3,
+      "runs": 3,
+      "sessions": 5,
+      "liftedKg": 0
+    },
+    {
+      "month": "2026-11",
+      "runKm": 3.7,
+      "runs": 1,
+      "sessions": 4,
+      "liftedKg": 6402
+    },
+    {
+      "month": "2026-12",
+      "runKm": 0.0,
+      "runs": 0,
+      "sessions": 0,
+      "liftedKg": 0
+    }
+  ],
+  "highlights": {
+    "longestRunKm": 21.8,
+    "biggestMonth": {
+      "month": "2026-07",
+      "runKm": 218.3
+    },
+    "avgPaceSec": 516,
+    "elevationM": 2760
+  },
+  "mix": [
+    {
+      "activity": "Padel",
+      "sessions": 3,
+      "hours": 6.5
+    },
+    {
+      "activity": "Running",
+      "sessions": 7,
+      "hours": 6.4
+    },
+    {
+      "activity": "Gym",
+      "sessions": 1,
+      "hours": 0.8
+    },
+    {
+      "activity": "Walking",
+      "sessions": 1,
+      "hours": 0.5
+    },
+    {
+      "activity": "Yoga",
+      "sessions": 1,
+      "hours": 0.1
+    },
+    {
+      "activity": "Stairmaster",
+      "sessions": 1,
+      "hours": 0.1
+    }
+  ]
+}
