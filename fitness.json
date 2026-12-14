@@ -1,6 +1,6 @@
 {
   "source": "garmin",
-  "updated": "2026-12-12T20:20:27+00:00",
+  "updated": "2026-12-14T04:20:06+00:00",
   "credit": "Garmin Forerunner 570",
   "totals": {
     "year": 2026,
@@ -8,7 +8,7 @@
     "runs": 37,
     "sessions": 67,
     "hours": 88,
-    "streakWeeks": 1,
+    "streakWeeks": 0,
     "liftedKg": 32402,
     "strengthSessions": 7
   },
