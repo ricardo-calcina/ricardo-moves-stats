@@ -1,6 +1,6 @@
 {
   "source": "garmin",
-  "updated": "2026-12-17T04:20:06+00:00",
+  "updated": "2026-12-18T04:20:06+00:00",
   "steps": {
     "calendar": [
       {
@@ -717,10 +717,14 @@
       },
       {
         "date": "2026-12-17",
-        "steps": 532
+        "steps": 2110
+      },
+      {
+        "date": "2026-12-18",
+        "steps": 898
       }
     ],
-    "avg30": 2268,
+    "avg30": 2288,
     "best": {
       "date": "2026-06-28",
       "steps": 37192
@@ -728,12 +732,6 @@
   },
   "sleep": {
     "nights": [
-      {
-        "date": "2026-12-04",
-        "asleep": 518,
-        "deep": 100,
-        "rem": 137
-      },
       {
         "date": "2026-12-05",
         "asleep": 586,
@@ -808,14 +806,20 @@
       },
       {
         "date": "2026-12-17",
+        "asleep": 167,
+        "deep": 96,
+        "rem": 0
+      },
+      {
+        "date": "2026-12-18",
         "asleep": null,
         "deep": null,
         "rem": null
       }
     ],
-    "avg30": 443,
-    "scoreAvg30": 78,
-    "deepRemShare": 42
+    "avg30": 433,
+    "scoreAvg30": 76,
+    "deepRemShare": 43
   },
   "hrv": {
     "weeks": [
@@ -865,10 +869,10 @@
       },
       {
         "week": "2026-12-14",
-        "avg": 65
+        "avg": 62
       }
     ],
-    "avg30": 67
+    "avg30": 66
   },
   "restingHr": {
     "avg30": 49
