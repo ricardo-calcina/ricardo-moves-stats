@@ -1,6 +1,6 @@
 {
   "source": "garmin",
-  "updated": "2026-12-18T04:20:06+00:00",
+  "updated": "2026-12-19T04:20:06+00:00",
   "steps": {
     "calendar": [
       {
@@ -721,10 +721,14 @@
       },
       {
         "date": "2026-12-18",
-        "steps": 898
+        "steps": 2538
+      },
+      {
+        "date": "2026-12-19",
+        "steps": 34
       }
     ],
-    "avg30": 2288,
+    "avg30": 2310,
     "best": {
       "date": "2026-06-28",
       "steps": 37192
@@ -732,12 +736,6 @@
   },
   "sleep": {
     "nights": [
-      {
-        "date": "2026-12-05",
-        "asleep": 586,
-        "deep": 79,
-        "rem": 193
-      },
       {
         "date": "2026-12-06",
         "asleep": 212,
@@ -812,12 +810,18 @@
       },
       {
         "date": "2026-12-18",
+        "asleep": 315,
+        "deep": 32,
+        "rem": 112
+      },
+      {
+        "date": "2026-12-19",
         "asleep": null,
         "deep": null,
         "rem": null
       }
     ],
-    "avg30": 433,
+    "avg30": 430,
     "scoreAvg30": 76,
     "deepRemShare": 43
   },
@@ -869,13 +873,13 @@
       },
       {
         "week": "2026-12-14",
-        "avg": 62
+        "avg": 60
       }
     ],
     "avg30": 66
   },
   "restingHr": {
-    "avg30": 49
+    "avg30": 50
   },
   "credit": "Garmin Forerunner 570"
 }
