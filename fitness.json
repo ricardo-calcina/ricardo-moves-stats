@@ -1,6 +1,6 @@
 {
   "source": "garmin",
-  "updated": "2026-12-18T04:20:06+00:00",
+  "updated": "2026-12-25T04:20:06+00:00",
   "credit": "Garmin Forerunner 570",
   "totals": {
     "year": 2026,
@@ -115,8 +115,8 @@
     },
     {
       "activity": "Running",
-      "sessions": 6,
-      "hours": 5.9
+      "sessions": 5,
+      "hours": 5.4
     },
     {
       "activity": "Gym",
