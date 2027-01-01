@@ -1,25 +1,18 @@
 {
   "source": "garmin",
-  "updated": "2026-12-31T04:20:06+00:00",
+  "updated": "2027-01-01T04:20:11+00:00",
   "credit": "Garmin Forerunner 570",
   "totals": {
-    "year": 2026,
-    "runKm": 401,
-    "runs": 37,
-    "sessions": 67,
-    "hours": 88,
+    "year": 2027,
+    "runKm": 0,
+    "runs": 0,
+    "sessions": 0,
+    "hours": 0,
     "streakWeeks": 0,
-    "liftedKg": 32402,
-    "strengthSessions": 7
+    "liftedKg": 0,
+    "strengthSessions": 0
   },
   "monthly": [
-    {
-      "month": "2026-01",
-      "runKm": 0.0,
-      "runs": 0,
-      "sessions": 0,
-      "liftedKg": 0
-    },
     {
       "month": "2026-02",
       "runKm": 0.0,
@@ -96,16 +89,23 @@
       "runs": 0,
       "sessions": 0,
       "liftedKg": 0
+    },
+    {
+      "month": "2027-01",
+      "runKm": 0.0,
+      "runs": 0,
+      "sessions": 0,
+      "liftedKg": 0
     }
   ],
   "highlights": {
-    "longestRunKm": 21.8,
+    "longestRunKm": 0.0,
     "biggestMonth": {
       "month": "2026-07",
       "runKm": 218.3
     },
-    "avgPaceSec": 516,
-    "elevationM": 2760
+    "avgPaceSec": null,
+    "elevationM": 0
   },
   "mix": [
     {
@@ -114,14 +114,14 @@
       "hours": 4.6
     },
     {
-      "activity": "Running",
-      "sessions": 2,
-      "hours": 1.0
-    },
-    {
       "activity": "Gym",
       "sessions": 1,
       "hours": 0.8
+    },
+    {
+      "activity": "Running",
+      "sessions": 1,
+      "hours": 0.6
     },
     {
       "activity": "Yoga",
